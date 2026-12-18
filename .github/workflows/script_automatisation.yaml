@@ -1,6 +1,6 @@
 on:
   schedule:
-    - cron:  "18 5 * * *"
+    - cron:  "18 4 * * *"
   workflow_dispatch:
 
 name: Daily update
